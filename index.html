@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Toko Online Murung Raya</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header class="top"><div class="wrap"><h1 id="storeName">Toko Online Murung Raya</h1><p>Belanja mudah, aman, dan terpercaya</p><a class="adminlink" href="/admin.html">Login Admin</a></div></header>
+<nav><a href="#produk">Produk</a><a href="#galeri">Galeri</a><a href="#berita">Berita</a><a href="#profil">Profil</a><a href="#checkout">Checkout</a></nav>
+<main class="wrap">
+<section class="hero"><h2>Selamat Datang!</h2><p>Temukan produk pilihan dari Murung Raya.</p></section>
+<section id="produk"><h2>Daftar Produk</h2><div id="products" class="cards"></div></section>
+<section id="cart"><h2>Keranjang Belanja</h2><div id="cartItems"></div><strong id="cartTotal">Total: Rp0</strong></section>
+<section id="checkout"><h2>Checkout Pesanan</h2><form id="checkoutForm">
+<label>Nama lengkap<input name="name" required maxlength="100"></label>
+<label>Nomor WhatsApp<input name="phone" required inputmode="tel"></label>
+<label>Alamat lengkap<textarea name="address" required></textarea></label>
+<label>Metode pembayaran<select name="payment_method"><option value="TRANSFER">Transfer bank</option><option value="QRIS">QRIS</option><option value="COD">COD (Bayar di tempat)</option></select></label>
+<label>Catatan pesanan<textarea name="notes"></textarea></label>
+<button>BUAT PESANAN</button></form><div id="orderResult"></div></section>
+<section id="galeri"><h2>Galeri Foto</h2><div id="gallery" class="cards"></div></section>
+<section id="berita"><h2>Berita Kegiatan</h2><div id="news"></div></section>
+<section id="profil"><h2>Profil Toko</h2><p>Toko Online Murung Raya menyediakan produk untuk pelanggan di Murung Raya dan sekitarnya.</p></section>
+</main><footer>© Toko Online Murung Raya</footer><script src="/app.js"></script></body></html>
